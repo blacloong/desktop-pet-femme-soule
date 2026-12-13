@@ -2,7 +2,7 @@
   "name": "femme-soule",
   "version": "2.0.0",
   "private": true,
-  "description": "Femme Soule desktop pet - crawls along the Windows screen edges, 90 degree turn at every corner",
+  "description": "Femme Soule desktop pet - a fan-made desktop pet based on the character from PUKEY GODDESS SHOT TRICK",
   "main": "main-v2.js",
   "scripts": {
     "start": "electron . --no-sandbox",
