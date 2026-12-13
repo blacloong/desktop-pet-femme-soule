@@ -50,7 +50,7 @@
 
 ## 下载与运行
 
-到 [Releases](../../releases) 下载 `Femme Soule.exe`，放到一个可写目录双击即可。
+到 [Releases](../../releases) 下载最新的 exe，放到一个可写目录双击即可。
 
 - 免安装、单文件，不需要 Node.js / .NET / VC++ 运行库
 - 首次运行会自解压到 `%TEMP%`，大约 370MB，需要几秒
