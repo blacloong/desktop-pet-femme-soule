@@ -1,0 +1,53 @@
+{
+  "name": "femme-soule",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Femme Soule desktop pet - crawls along the Windows screen edges, 90 degree turn at every corner",
+  "main": "main-v2.js",
+  "scripts": {
+    "start": "electron . --no-sandbox",
+    "build:assets": "python scripts/extract-v2.py",
+    "dist": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "44.5.1",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.femmesoule.pet",
+    "productName": "Femme Soule",
+    "asar": true,
+    "electronDist": "node_modules/electron/dist",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "main-v2.js",
+      "preload-v2.js",
+      "renderer/**",
+      "assets-v2/**",
+      "package.json"
+    ],
+    "electronLanguages": [
+      "zh-CN",
+      "en-US"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "Femme Soule.${ext}"
+    },
+    "portable": {
+      "artifactName": "Femme Soule.exe",
+      "requestExecutionLevel": "user"
+    }
+  }
+}

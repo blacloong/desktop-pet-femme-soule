@@ -1,0 +1,16 @@
+node_modules/
+.pnpm-store/
+.store/
+.profile/
+.pkgprofile/
+.docprofile/
+release/
+dist/
+*.log
+config-v2.json
+selftest/
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+.DS_Store
