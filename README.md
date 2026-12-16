@@ -4,12 +4,13 @@
 
 
 <p align="center">
-  <img src="docs/demo-1.gif" width="32%">
-  <img src="docs/demo-2.gif" width="32%">
-  <img src="docs/demo-3.gif" width="32%">
+  <img src="docs/demo-1.gif" width="24%">
+  <img src="docs/demo-2.gif" width="24%">
+  <img src="docs/demo-3.gif" width="24%">
+  <img src="docs/demo-4.gif" width="24%">
 </p>
 
-<p align="center"><sub>三段实机录屏</sub></p>
+<p align="center"><sub>四段实机录屏</sub></p>
 
 ## 关于
 
@@ -41,4 +42,3 @@
 
 - 只投放在主显示器
 - 未做代码签名
-

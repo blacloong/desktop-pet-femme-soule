@@ -1,21 +1,20 @@
 {
-  "name": "femme-soule",
-  "version": "2.0.0",
+  "name": "desktop-pet-v3",
+  "version": "3.0.0",
   "private": true,
-  "description": "Femme Soule desktop pet - a fan-made desktop pet based on the character from PUKEY GODDESS SHOT TRICK",
-  "main": "main-v2.js",
+  "description": "FemmeSoule desktop pet v3 - walking, drinking, glass, exposure",
+  "main": "main-v3.js",
   "scripts": {
     "start": "electron . --no-sandbox",
-    "build:assets": "python scripts/extract-v2.py",
-    "dist": "electron-builder --win portable --x64"
+    "build:assets": "python scripts/extract-v3.py"
   },
   "devDependencies": {
-    "electron": "44.5.1",
-    "electron-builder": "26.18.0"
+    "electron": "43.3.0",
+    "electron-builder": "^26.18.0"
   },
   "build": {
     "appId": "com.femmesoule.pet",
-    "productName": "Femme Soule",
+    "productName": "FemmeSoule",
     "asar": true,
     "electronDist": "node_modules/electron/dist",
     "directories": {
@@ -23,10 +22,12 @@
       "buildResources": "build"
     },
     "files": [
-      "main-v2.js",
-      "preload-v2.js",
+      "main-v3.js",
+      "preload-v3.js",
+      "logger-v3.js",
       "renderer/**",
-      "assets-v2/**",
+      "assets-v3/**",
+      "!assets-v3/icon.png",
       "package.json"
     ],
     "electronLanguages": [
@@ -43,10 +44,10 @@
         }
       ],
       "icon": "build/icon.ico",
-      "artifactName": "Femme Soule.${ext}"
+      "artifactName": "FemmeSoule.${ext}"
     },
     "portable": {
-      "artifactName": "Femme Soule.exe",
+      "artifactName": "FemmeSoule.exe",
       "requestExecutionLevel": "user"
     }
   }

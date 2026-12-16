@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self' data:; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'"
+    />
+    <title>FemmeSoule</title>
+    <link rel="stylesheet" href="style-v3.css" />
+  </head>
+  <body>
+    <div id="stage">
+      <div id="clip">
+        <div id="world">
+          <img id="pet" alt="" draggable="false" />
+          <img id="glass" alt="" draggable="false" />
+        </div>
+      </div>
+      <img id="anim" alt="" draggable="false" />
+
+      <div id="menu" class="hidden">
+        <div class="panel" id="menuMain">
+          <div class="mi" data-sub="speed"><span class="label">移动速度</span><span class="arrow">›</span></div>
+          <div class="mi" data-sub="size"><span class="label">大小</span><span class="arrow">›</span></div>
+          <div class="mi" data-sub="rest"><span class="label">弹性系数</span><span class="arrow">›</span></div>
+          <div class="mi" data-sub="expose"><span class="label">露出比例</span><span class="arrow">›</span></div>
+          <div class="sep"></div>
+          <div class="mi toggle" data-toggle="randomReverse"><span class="chk">✓</span><span class="label">随机左右移动</span></div>
+          <div class="mi toggle" data-toggle="climbWall"><span class="chk">✓</span><span class="label">爬墙</span></div>
+          <div class="mi toggle" data-toggle="alwaysOnTop"><span class="chk">✓</span><span class="label">始终位于顶层</span></div>
+          <div class="sep"></div>
+          <div class="mi" data-action="drink"><span class="label">喝一杯</span></div>
+          <div class="mi" data-action="pause"><span class="label">暂停移动</span></div>
+          <div class="mi" data-action="home"><span class="label">回到任务栏</span></div>
+          <div class="sep"></div>
+          <div class="mi" data-action="quit"><span class="label">退出</span></div>
+        </div>
+
+        <div class="panel sub hidden" id="sub-speed" data-panel="speed">
+          <div class="sub-title">移动速度</div>
+          <input type="range" min="50" max="200" step="5" data-cfg="speed" />
+          <div class="sub-val">100 px/s</div>
+        </div>
+        <div class="panel sub hidden" id="sub-size" data-panel="size">
+          <div class="sub-title">大小</div>
+          <input type="range" min="20" max="150" step="5" data-cfg="size" />
+          <div class="sub-val">60%</div>
+        </div>
+        <div class="panel sub hidden" id="sub-rest" data-panel="rest">
+          <div class="sub-title">弹性系数</div>
+          <input type="range" min="0.2" max="0.7" step="0.05" data-cfg="rest" />
+          <div class="sub-val">0.35</div>
+        </div>
+        <div class="panel sub hidden" id="sub-expose" data-panel="expose">
+          <div class="sub-title">露出比例</div>
+          <input type="range" min="50" max="100" step="5" data-cfg="expose" />
+          <div class="sub-val">100%</div>
+        </div>
+      </div>
+    </div>
+    <script src="pet-v3.js"></script>
+  </body>
+</html>

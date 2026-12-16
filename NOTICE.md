@@ -11,9 +11,11 @@
 
 以下文件来自游戏官方美术素材，版权归 Alliance Arts / WHO YOU 所有：
 
-- `assets-v2/head/*.png` 由官方角色动画 `head.gif` 抽帧而来
-- `assets-v2/body/*.png` 由官方角色动画 `body.gif` 抽帧而来
-- `build/icon.ico` 和 `build/icon-512.png` 由官方角色立绘生成
+- `assets-v3/head/*.png` 由官方角色动画 `head.gif` 抽帧而来
+- `assets-v3/body/*.png` 由官方角色动画 `body.gif` 抽帧而来
+- `assets-v3/glass/*.png` 由官方酒杯动画 `酒杯.gif` 抽帧而来
+- `assets-v3/anim/*.gif` 和 `assets-v3/anim/*-last.png` 来自官方举杯、喝酒动画
+- `assets-v3/icon.ico`、`assets-v3/icon.png` 和 `build/icon.ico` 由官方角色立绘生成
 - `docs/demo-*.gif` 是实机录屏，画面中包含上述角色形象
 
 这些资源：

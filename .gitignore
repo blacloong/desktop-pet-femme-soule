@@ -7,8 +7,11 @@ node_modules/
 release/
 dist/
 *.log
+config-v3.json
 config-v2.json
 selftest/
+美术/
+preview-v3.png
 __pycache__/
 *.pyc
 Thumbs.db
